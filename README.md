@@ -42,7 +42,7 @@ You need the Figma desktop app. Plugins in development can't be loaded in the br
 4. Run **Plugins › Development › Mapii**.
 5. Click **Choose mapii-bundle.json** and pick a bundle, for example `examples/point-a/mapii-bundle.json`. Then click **Build map**.
 
-This repository is private, so the plugin can't download bundles from it by link; choose the file instead. The link box is for bundles hosted publicly.
+The plugin can load a bundle by choosing the file, or by pasting a raw GitHub link to a bundle in this public repository.
 
 The plugin adds a new page called `Mapii · <product> · <journey> · <date>`.
 
