@@ -2,16 +2,17 @@
 
 Mapii maps the current-state experience of a product for you. It walks a journey in a real browser, captures every screen and state, notes how each element looks and behaves, tests edge cases, and publishes an annotated map to Figma.
 
-This is the first working slice of the MVP described in [docs/PRD.md](docs/PRD.md): public websites, desktop and mobile, no login. The pilot is hotel booking on [Haven & Pine](https://github.com/s-chathuranga-j/booking-demo), a demo site built for test-automation practice.
+This is the first working slice of the MVP described in [docs/PRD.md](docs/PRD.md): public websites, desktop and mobile, no login. The pilot is hotel booking: first on [Haven & Pine](https://github.com/s-chathuranga-j/booking-demo), a practice site, and now on a live site, [Point A Hotels](https://www.pointahotels.com).
 
 ## What's here
 
 | Folder | What it does |
 | --- | --- |
 | `capture/` | The capture engine (Python and Playwright). It walks a journey and writes one map: `map.json` plus screenshots, and `mapii-bundle.json` for Figma. |
-| `capture/journeys/` | Journey scripts. `haven_pine.py` books a double room for two nights and stops at payment without paying. |
+| `capture/journeys/` | Journey scripts. `haven_pine.py` books a double room for two nights and stops at payment. `point_a.py` books one night at Point A Kings Cross, London, and stops before payment. |
 | `figma-plugin/` | The Figma plugin. It reads a map bundle and builds the annotated map in Figma. |
-| `examples/haven-pine/` | A real capture: 24 screens (10 pages and 14 states across desktop and mobile). |
+| `examples/haven-pine/` | Practice-site capture: 24 screens (10 pages and 14 states across desktop and mobile). |
+| `examples/point-a/` | Live-site capture of Point A Hotels: 21 screens (8 pages and 13 states), 339 notes, 4 tests and 89 flags. |
 | `tools/` | Test tools. They run the plugin outside Figma and draw a preview of the result. |
 
 ## What the Figma map contains
@@ -39,9 +40,11 @@ You need the Figma desktop app. Plugins in development can't be loaded in the br
 2. In Figma desktop, open any design file and choose **Plugins › Development › Import plugin from manifest…**. Select `figma-plugin/manifest.json`. You only do this once.
 3. Create a new design file (**+ › New design file**).
 4. Run **Plugins › Development › Mapii**.
-5. Leave the map link as it is to use the Haven & Pine example, or choose a `mapii-bundle.json` file. Then click **Build map**.
+5. Click **Choose mapii-bundle.json** and pick a bundle, for example `examples/point-a/mapii-bundle.json`. Then click **Build map**.
 
-The plugin adds a new page called `Mapii · Haven & Pine · Book a room · <date>`.
+This repository is private, so the plugin can't download bundles from it by link; choose the file instead. The link box is for bundles hosted publicly.
+
+The plugin adds a new page called `Mapii · <product> · <journey> · <date>`.
 
 ## Run a capture yourself
 
@@ -60,6 +63,24 @@ python3 capture/mapii_capture.py --journey haven_pine --base-url http://localhos
 
 Then choose `examples/haven-pine/mapii-bundle.json` in the plugin.
 
+### Point A Hotels (live site)
+
+```bash
+python3 capture/mapii_capture.py --journey point_a --base-url https://www.pointahotels.com --out examples/point-a
+```
+
+Point A's robots.txt allows the booking pages. The walk picks one night two weeks ahead, never enters card details and never presses **Finalise payment**. Please run it one walk at a time, and not on a schedule.
+
+What Mapii found on Point A (prompts for the designer, not verdicts):
+
+- The search bar's Location, Dates and Guests controls are `label` elements rather than buttons, and the calendar days and rate cards are plain `div` and `h3` elements that keyboard users can't reach.
+- On mobile, **Book now** is a paragraph, not a button.
+- The guest-details fields have visible labels that aren't connected to their inputs, so screen readers won't announce them.
+- Validation works on leaving a field: "First name is required." and "Email address must be a valid email".
+- On mobile, a price-comparison widget overlaps the room card and says "1 adult" for a two-guest search.
+
+![Point A calendar board](docs/previews/point-a-calendar.png)
+
 ## Test the plugin without Figma
 
 ```bash
@@ -72,4 +93,5 @@ python3 tools/render_tree.py /tmp/tree.json examples/haven-pine /tmp/board.png "
 - Journeys are scripted per site. Letting Mapii explore a site on its own comes next.
 - Screenshots are flat images. Editable layers are a later phase.
 - Notes come from the page structure. Vision-model notes and the evaluation framework are later phases.
-- Mapii never submits payment, and the pilot uses test data only.
+- Mapii never submits payment or a booking. Live-site walks use dummy text only in fields that are checked as you type.
+- Very long pages are captured to Figma's 4,096 px image limit at full sharpness; the board says how much of the page is shown. Sticky bars can appear mid-page in full-page screenshots.

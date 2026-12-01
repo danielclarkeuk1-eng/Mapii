@@ -76,7 +76,8 @@ class Recorder:
 
     # ---- navigation -------------------------------------------------
     def goto(self, path: str):
-        self.page.goto(self.base_url + path, wait_until="networkidle")
+        # Real sites keep analytics connections open, so wait for the document, then settle.
+        self.page.goto(self.base_url + path, wait_until="domcontentloaded", timeout=45000)
         self._settle()
 
     def _settle(self):
@@ -87,7 +88,8 @@ class Recorder:
         self.page.wait_for_timeout(350)
 
     # ---- capture ----------------------------------------------------
-    def capture(self, stage: str, name: str, kind: str = "page", description: str = "") -> Screen:
+    def capture(self, stage: str, name: str, kind: str = "page", description: str = "", top_only: bool = False) -> Screen:
+        """Screenshot the page. top_only keeps the first screen's height, for states on very long pages."""
         parent = None
         if kind == "state":
             pages = [s for s in self.screens if s.kind == "page"]
@@ -98,7 +100,27 @@ class Recorder:
         self.page.wait_for_timeout(150)
         data = self.page.evaluate(EXTRACT_JS)
         file = f"screens/{sid}.png"
-        png = self.page.screenshot(full_page=True, animations="disabled")
+        vp = self.page.viewport_size
+        scale = VIEWPORTS[self.viewport]["scale"]
+        longest = FIGMA_MAX_IMAGE // scale  # tallest page Figma can take at full resolution
+        cut = None
+        if top_only:
+            png = self.page.screenshot(animations="disabled")
+            cut = vp["height"]
+        elif data["page"]["height"] > longest:
+            # Very long pages: keep full sharpness and capture the top part, rather than shrinking the lot
+            png = self.page.screenshot(full_page=True, animations="disabled",
+                                       clip={"x": 0, "y": 0, "width": vp["width"], "height": longest})
+            cut = longest
+            more = f'Long page: the first {longest:,} px of {data["page"]["height"]:,} px are shown.'
+            description = (description + " " + more).strip()
+        else:
+            png = self.page.screenshot(full_page=True, animations="disabled")
+        if cut:
+            inside = lambda o: o.get("box") and o["box"]["y"] < cut
+            for k in ("elements", "headings", "alerts", "images", "landmarks"):
+                data[k] = [o for o in data[k] if not isinstance(o, dict) or "box" not in o or inside(o)]
+            data["page"]["height"] = cut
         img = Image.open(io.BytesIO(png))
         if max(img.size) > FIGMA_MAX_IMAGE:
             ratio = FIGMA_MAX_IMAGE / max(img.size)
@@ -134,12 +156,17 @@ class Recorder:
         try:
             info = loc.evaluate(
                 """el => { const r = el.getBoundingClientRect();
-                return { testId: el.getAttribute('data-test-id') || el.getAttribute('data-testid'),
+                const tag = el.tagName.toLowerCase(), role = el.getAttribute('role') || '';
+                const native = ['a','button','input','select','textarea','summary','option'].includes(tag) && !(tag === 'a' && !el.hasAttribute('href'))
+                  || ['button','link','checkbox','radio','switch','tab','menuitem','option','combobox','slider'].includes(role)
+                  || !!el.querySelector(':scope > input, :scope > button');
+                return { testId: el.getAttribute('data-test-id') || el.getAttribute('data-testid'), tag, native,
+                         focusable: el.tabIndex >= 0,
                          box: { x: Math.round(r.left + scrollX), y: Math.round(r.top + scrollY), w: Math.round(r.width), h: Math.round(r.height) },
                          text: (el.getAttribute('aria-label') || el.innerText || el.value || '').replace(/\\s+/g,' ').trim() } }"""
             )
         except Exception:
-            info = {"testId": None, "box": None, "text": ""}
+            info = {"testId": None, "box": None, "text": "", "tag": None, "native": True, "focusable": True}
         return info
 
     def _act(self, verb: str, loc: Locator, label: str, navigates: bool, value=None, fn=None):
@@ -147,7 +174,8 @@ class Recorder:
         entry = {
             "step": len(self.log) + 1, "verb": verb, "target": label, "value": value,
             "testId": info["testId"], "box": info["box"], "screen": self.current.id if self.current else None,
-            "navigates": navigates,
+            "navigates": navigates, "tag": info.get("tag"), "native": info.get("native", True),
+            "focusable": info.get("focusable", True),
         }
         fn()
         self._settle()
@@ -159,6 +187,13 @@ class Recorder:
     def click(self, loc: Locator, label: str, navigates: bool = False):
         before = self.page.url
         entry = self._act("click", loc, label, navigates, fn=lambda: loc.click())
+        if navigates and self.page.url == before:
+            # Single-page apps change the address after their own loading step; allow time.
+            try:
+                self.page.wait_for_function("u => location.href !== u", arg=before, timeout=45000)
+                self._settle()
+            except Exception:
+                pass
         if navigates and self.page.url == before:
             raise RuntimeError(f'"{label}" was expected to open a new page but the address did not change ({before}).')
         return entry
@@ -278,6 +313,22 @@ def build_annotations(screen: Screen, screen_names: dict) -> tuple[list, list]:
                     f'{sum(1 for i in g["items"] if i.get("disabled"))} disabled at capture.',
             "flags": [], "tested": any(same_element(i, a) for i in g["items"] for a in screen.actions),
         })
+    # Things Mapii clicked that are not real controls (eg a div used as a button)
+    for a in screen.actions:
+        if a["verb"] != "click" or a.get("native", True) or not a.get("box") or a["box"]["w"] == 0 \
+                or a["box"]["y"] >= screen.image["cssHeight"]:
+            continue
+        if any(same_element(m, a) for m in markers):
+            continue
+        kb = "It can receive keyboard focus" if a.get("focusable") else "It cannot receive keyboard focus"
+        note = (f'Clickable {a["tag"]} "{short(a["target"], 50)}" acting as a control, with no button, link or form role. '
+                f'{kb}. Tested: click' + (f' opens {screen_names.get(a["leadsTo"], a["leadsTo"])}.' if a.get("leadsTo") else "."))
+        markers.append({"kind": "element", "role": "clickable", "name": a["target"], "testId": a.get("testId"), "box": a["box"],
+                        "note": note, "tested": True,
+                        "flags": [{"rule": "WCAG 2.2 SC 4.1.2 Name, Role, Value",
+                                   "text": "Acts as a control but has no control role, so screen readers may not announce it."}]
+                                 + ([] if a.get("focusable") else [{"rule": "WCAG 2.2 SC 2.1.1 Keyboard",
+                                   "text": "Not focusable, so keyboard users may not be able to use it."}])})
     for a in data["alerts"]:
         markers.append({"kind": "message", "role": a["role"], "name": short(a["text"], 60), "testId": None,
                         "box": a["box"], "note": f'Message shown: "{short(a["text"], 160)}"', "flags": [], "tested": True})

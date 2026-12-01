@@ -19,12 +19,12 @@
 <h1>Mapii</h1>
 <p>Builds an annotated current-state map from a Mapii capture.</p>
 
-<label class="block" for="url">Map link</label>
-<input id="url" type="text" value="https://raw.githubusercontent.com/danielclarkeuk1-eng/Mapii/main/examples/haven-pine/mapii-bundle.json" />
-<div class="or">or</div>
 <label class="block" for="file">Map file</label>
 <div class="drop" id="drop">Choose <b>mapii-bundle.json</b></div>
 <input id="file" type="file" accept=".json,application/json" hidden />
+<div class="or">or</div>
+<label class="block" for="url">Map link (public files only)</label>
+<input id="url" type="text" value="" placeholder="https://…/mapii-bundle.json" />
 
 <label class="block">Include</label>
 <div class="row"><input type="checkbox" id="desktop" checked /><label for="desktop">Desktop screens</label></div>
@@ -56,10 +56,11 @@
     $('build').disabled = true;
     try {
       let bundle = fileBundle;
+      if (!bundle && !$('url').value.trim()) throw new Error('Choose a mapii-bundle.json file first.');
       if (!bundle) {
         status('Downloading the map…');
         const res = await fetch($('url').value.trim());
-        if (!res.ok) throw new Error('Download failed (' + res.status + ')');
+        if (!res.ok) throw new Error('Download failed (' + res.status + '). Links to a private repository will not work; choose the file instead.');
         bundle = await res.json();
       }
       if (!bundle.mapii || !bundle.screens) throw new Error('This does not look like a Mapii map bundle.');
