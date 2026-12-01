@@ -1,0 +1,14 @@
+{
+  "name": "Mapii",
+  "id": "mapii-current-state-mapper",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": ["https://raw.githubusercontent.com", "https://github.com", "https://objects.githubusercontent.com"],
+    "devAllowedDomains": ["http://localhost:8000"],
+    "reasoning": "Loads a Mapii map bundle from a link the designer pastes, such as the example on GitHub."
+  }
+}
