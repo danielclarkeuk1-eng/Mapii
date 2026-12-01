@@ -36,10 +36,18 @@
   };
   const clean = (s) => (s || '').replace(/\s+/g, ' ').trim();
   // Label text without the text of any control inside the label (eg a select's options)
+  // Label text without the text of controls inside it (eg a select's options).
+  // Uses the live element so line breaks between blocks are kept, then takes the
+  // first line, which is the label itself rather than any description under it.
   const textOf = (node) => {
-    const c = node.cloneNode(true);
-    c.querySelectorAll('select,option,input,textarea,button').forEach(n => n.remove());
-    return clean(c.innerText || c.textContent);
+    // Card-style choices (a tick box or option wrapped round a title and description) use the title
+    const choice = node.querySelector('input[type=checkbox],input[type=radio]');
+    const strong = choice && node.querySelector('strong,b,h2,h3,h4');
+    if (strong && clean(strong.innerText)) return clean(strong.innerText);
+    let t = node.innerText || '';
+    node.querySelectorAll('select,textarea').forEach(c => { t = t.replace(c.innerText || '', ' '); });
+    const first = t.split('\n').map(clean).filter(Boolean)[0] || '';
+    return first;
   };
   const labelText = (el) => {
     if (el.getAttribute('aria-label')) return clean(el.getAttribute('aria-label'));
@@ -117,6 +125,10 @@
     } else if (role === 'link') {
       try { const u = new URL(el.getAttribute('href'), location.href); item.href = u.origin === location.origin ? u.pathname + u.hash : u.href; } catch (e) { item.href = el.getAttribute('href'); }
     }
+    // Card context, so repeated names like "Select room" can be told apart
+    const card = el.closest('article,li,[class*="card"]');
+    const ch = card && card.querySelector('h2,h3,h4,strong');
+    if (ch && clean(ch.innerText) && !name.includes(clean(ch.innerText))) item.context = clean(ch.innerText);
     if (el.getAttribute('aria-expanded') !== null) item.expanded = el.getAttribute('aria-expanded') === 'true';
     if (groupable(name)) {
       let g = el.parentElement;
@@ -136,8 +148,16 @@
   const headings = [...document.querySelectorAll('h1,h2,h3,[role=heading]')].filter(visible)
     .map(h => ({ level: Number(h.tagName[1]) || Number(h.getAttribute('aria-level')) || 2, text: clean(h.innerText), box: box(h) }))
     .filter(h => h.text);
+  // Messages. A live region that wraps a whole list (eg "4 rooms match") is
+  // reduced to its first line and the top of its box.
   const alerts = [...document.querySelectorAll('[role=alert],[role=status],[aria-live],.error')].filter(visible)
-    .map(a => ({ text: clean(a.innerText), box: box(a), role: a.getAttribute('role') || 'error' }))
+    .map(a => {
+      const b = box(a);
+      const big = b.h > 120 || a.querySelector(INTERACTIVE);
+      const text = big ? clean((a.innerText || '').split('\n').map(clean).filter(Boolean)[0]) : clean(a.innerText);
+      if (big) b.h = Math.min(b.h, 36);
+      return { text, box: b, role: a.getAttribute('role') || 'error' };
+    })
     .filter(a => a.text);
   const images = [...document.querySelectorAll('img')].filter(visible)
     .map(i => ({ alt: i.getAttribute('alt'), box: box(i), decorative: i.getAttribute('alt') === '' }));

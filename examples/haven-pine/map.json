@@ -11,7 +11,7 @@
     "goal": "Book a double room for two nights, stopping at payment without paying.",
     "flow": "standard"
   },
-  "capturedAt": "2026-12-01T12:34:24+00:00",
+  "capturedAt": "2026-12-01T13:38:56+00:00",
   "baseUrl": "http://localhost:5173",
   "viewports": {
     "desktop": {
@@ -136,7 +136,7 @@
             "w": 116,
             "h": 29
           },
-          "note": "Link \"Standard\", goes to /.",
+          "note": "Link \"Standard\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 4
@@ -152,7 +152,7 @@
             "w": 116,
             "h": 29
           },
-          "note": "Link \"A/B variant\", goes to /.",
+          "note": "Link \"A/B variant\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 5
@@ -168,7 +168,7 @@
             "w": 116,
             "h": 29
           },
-          "note": "Link \"Breakfast incl.\", goes to /.",
+          "note": "Link \"Breakfast incl.\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 6
@@ -184,7 +184,7 @@
             "w": 452,
             "h": 45
           },
-          "note": "Dropdown \"Destination\", 3 options: Berlin, Germany, Hamburg, Germany, Munich, Germany, shows \"Berlin, Germany\".",
+          "note": "Dropdown \"Destination\" (Find a room), 3 options: Berlin, Germany, Hamburg, Germany, Munich, Germany, shows \"Berlin, Germany\".",
           "flags": [],
           "tested": false,
           "n": 7
@@ -200,7 +200,7 @@
             "w": 176,
             "h": 62
           },
-          "note": "Button \"CHECK IN Select date\".",
+          "note": "Button \"CHECK IN Select date\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 8
@@ -216,7 +216,7 @@
             "w": 176,
             "h": 62
           },
-          "note": "Button \"CHECK OUT Select date\".",
+          "note": "Button \"CHECK OUT Select date\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 9
@@ -224,7 +224,7 @@
         {
           "kind": "element",
           "role": "combobox",
-          "name": "Rooms",
+          "name": "ROOMS",
           "testId": "search-rooms-select",
           "box": {
             "x": 1215,
@@ -232,7 +232,7 @@
             "w": 80,
             "h": 24
           },
-          "note": "Dropdown \"Rooms\", 3 options: 1, 2, 3, shows \"1\".",
+          "note": "Dropdown \"ROOMS\" (Find a room), 3 options: 1, 2, 3, shows \"1\".",
           "flags": [],
           "tested": false,
           "n": 10
@@ -248,7 +248,7 @@
             "w": 450,
             "h": 48
           },
-          "note": "Button \"Room 1 2 adults, 0 children\".",
+          "note": "Button \"Room 1 2 adults, 0 children\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 11
@@ -264,7 +264,7 @@
             "w": 16,
             "h": 16
           },
-          "note": "Checkbox \"My dates are flexible (± 2 days)\", not selected.",
+          "note": "Checkbox \"My dates are flexible (± 2 days)\" (Find a room), not selected.",
           "flags": [],
           "tested": false,
           "n": 12
@@ -280,7 +280,7 @@
             "w": 16,
             "h": 16
           },
-          "note": "Checkbox \"I need an accessible room\", not selected.",
+          "note": "Checkbox \"I need an accessible room\" (Find a room), not selected.",
           "flags": [],
           "tested": false,
           "n": 13
@@ -296,7 +296,7 @@
             "w": 245,
             "h": 50
           },
-          "note": "Button \"Search available rooms →\". Tested: click shows \"Choose a check-out date after your check-in date.\".",
+          "note": "Button \"Search available rooms →\" (Find a room). Tested: click shows \"Choose a check-out date after your check-in date.\".",
           "flags": [],
           "tested": true,
           "n": 14
@@ -490,7 +490,7 @@
             "w": 116,
             "h": 29
           },
-          "note": "Link \"Standard\", goes to /.",
+          "note": "Link \"Standard\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 4,
@@ -507,7 +507,7 @@
             "w": 116,
             "h": 29
           },
-          "note": "Link \"A/B variant\", goes to /.",
+          "note": "Link \"A/B variant\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 5,
@@ -524,7 +524,7 @@
             "w": 116,
             "h": 29
           },
-          "note": "Link \"Breakfast incl.\", goes to /.",
+          "note": "Link \"Breakfast incl.\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 6,
@@ -541,7 +541,7 @@
             "w": 452,
             "h": 45
           },
-          "note": "Dropdown \"Destination\", 3 options: Berlin, Germany, Hamburg, Germany, Munich, Germany, shows \"Berlin, Germany\".",
+          "note": "Dropdown \"Destination\" (Find a room), 3 options: Berlin, Germany, Hamburg, Germany, Munich, Germany, shows \"Berlin, Germany\".",
           "flags": [],
           "tested": false,
           "n": 7,
@@ -558,7 +558,7 @@
             "w": 176,
             "h": 62
           },
-          "note": "Button \"CHECK IN Select date\". Tested: click.",
+          "note": "Button \"CHECK IN Select date\" (Find a room). Tested: click.",
           "flags": [],
           "tested": true,
           "n": 8,
@@ -575,7 +575,7 @@
             "w": 176,
             "h": 62
           },
-          "note": "Button \"CHECK OUT Select date\".",
+          "note": "Button \"CHECK OUT Select date\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 9,
@@ -584,7 +584,7 @@
         {
           "kind": "element",
           "role": "combobox",
-          "name": "Rooms",
+          "name": "ROOMS",
           "testId": "search-rooms-select",
           "box": {
             "x": 1215,
@@ -592,7 +592,7 @@
             "w": 80,
             "h": 24
           },
-          "note": "Dropdown \"Rooms\", 3 options: 1, 2, 3, shows \"1\".",
+          "note": "Dropdown \"ROOMS\" (Find a room), 3 options: 1, 2, 3, shows \"1\".",
           "flags": [],
           "tested": false,
           "n": 10,
@@ -609,7 +609,7 @@
             "w": 450,
             "h": 48
           },
-          "note": "Button \"Room 1 2 adults, 0 children\".",
+          "note": "Button \"Room 1 2 adults, 0 children\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 11,
@@ -626,7 +626,7 @@
             "w": 16,
             "h": 16
           },
-          "note": "Checkbox \"My dates are flexible (± 2 days)\", not selected.",
+          "note": "Checkbox \"My dates are flexible (± 2 days)\" (Find a room), not selected.",
           "flags": [],
           "tested": false,
           "n": 12,
@@ -643,7 +643,7 @@
             "w": 16,
             "h": 16
           },
-          "note": "Checkbox \"I need an accessible room\", not selected.",
+          "note": "Checkbox \"I need an accessible room\" (Find a room), not selected.",
           "flags": [],
           "tested": false,
           "n": 13,
@@ -677,7 +677,7 @@
             "w": 245,
             "h": 50
           },
-          "note": "Button \"Search available rooms →\".",
+          "note": "Button \"Search available rooms →\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 15,
@@ -864,7 +864,7 @@
             "w": 116,
             "h": 29
           },
-          "note": "Link \"Standard\", goes to /.",
+          "note": "Link \"Standard\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 4,
@@ -881,7 +881,7 @@
             "w": 116,
             "h": 29
           },
-          "note": "Link \"A/B variant\", goes to /.",
+          "note": "Link \"A/B variant\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 5,
@@ -898,7 +898,7 @@
             "w": 116,
             "h": 29
           },
-          "note": "Link \"Breakfast incl.\", goes to /.",
+          "note": "Link \"Breakfast incl.\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 6,
@@ -915,7 +915,7 @@
             "w": 452,
             "h": 45
           },
-          "note": "Dropdown \"Destination\", 3 options: Berlin, Germany, Hamburg, Germany, Munich, Germany, shows \"Berlin, Germany\".",
+          "note": "Dropdown \"Destination\" (Find a room), 3 options: Berlin, Germany, Hamburg, Germany, Munich, Germany, shows \"Berlin, Germany\".",
           "flags": [],
           "tested": false,
           "n": 7,
@@ -932,7 +932,7 @@
             "w": 176,
             "h": 62
           },
-          "note": "Button \"CHECK IN Select date\".",
+          "note": "Button \"CHECK IN Select date\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 8,
@@ -949,7 +949,7 @@
             "w": 176,
             "h": 62
           },
-          "note": "Button \"CHECK OUT Select date\".",
+          "note": "Button \"CHECK OUT Select date\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 9,
@@ -958,7 +958,7 @@
         {
           "kind": "element",
           "role": "combobox",
-          "name": "Rooms",
+          "name": "ROOMS",
           "testId": "search-rooms-select",
           "box": {
             "x": 1215,
@@ -966,7 +966,7 @@
             "w": 80,
             "h": 24
           },
-          "note": "Dropdown \"Rooms\", 3 options: 1, 2, 3, shows \"1\".",
+          "note": "Dropdown \"ROOMS\" (Find a room), 3 options: 1, 2, 3, shows \"1\".",
           "flags": [],
           "tested": false,
           "n": 10,
@@ -983,7 +983,7 @@
             "w": 450,
             "h": 48
           },
-          "note": "Button \"Room 1 2 adults, 0 children\".",
+          "note": "Button \"Room 1 2 adults, 0 children\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 11,
@@ -1000,7 +1000,7 @@
             "w": 19,
             "h": 35
           },
-          "note": "Button \"Previous month\", disabled at capture.",
+          "note": "Button \"Previous month\" (Find a room), disabled at capture.",
           "flags": [
             {
               "rule": "WCAG 2.2 SC 2.5.8 Target Size (Minimum)",
@@ -1022,7 +1022,7 @@
             "w": 19,
             "h": 35
           },
-          "note": "Button \"Next month\".",
+          "note": "Button \"Next month\" (Find a room).",
           "flags": [
             {
               "rule": "WCAG 2.2 SC 2.5.8 Target Size (Minimum)",
@@ -1044,7 +1044,7 @@
             "w": 26,
             "h": 35
           },
-          "note": "Button \"Close calendar\".",
+          "note": "Button \"Close calendar\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 14,
@@ -1061,7 +1061,7 @@
             "w": 16,
             "h": 16
           },
-          "note": "Checkbox \"My dates are flexible (± 2 days)\", not selected.",
+          "note": "Checkbox \"My dates are flexible (± 2 days)\" (Find a room), not selected.",
           "flags": [],
           "tested": false,
           "n": 15,
@@ -1078,7 +1078,7 @@
             "w": 16,
             "h": 16
           },
-          "note": "Checkbox \"I need an accessible room\", not selected.",
+          "note": "Checkbox \"I need an accessible room\" (Find a room), not selected.",
           "flags": [],
           "tested": false,
           "n": 16,
@@ -1146,7 +1146,7 @@
             "w": 245,
             "h": 50
           },
-          "note": "Button \"Search available rooms →\".",
+          "note": "Button \"Search available rooms →\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 20,
@@ -1338,7 +1338,7 @@
             "w": 116,
             "h": 29
           },
-          "note": "Link \"Standard\", goes to /.",
+          "note": "Link \"Standard\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 4,
@@ -1355,7 +1355,7 @@
             "w": 116,
             "h": 29
           },
-          "note": "Link \"A/B variant\", goes to /.",
+          "note": "Link \"A/B variant\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 5,
@@ -1372,7 +1372,7 @@
             "w": 116,
             "h": 29
           },
-          "note": "Link \"Breakfast incl.\", goes to /.",
+          "note": "Link \"Breakfast incl.\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 6,
@@ -1389,7 +1389,7 @@
             "w": 452,
             "h": 45
           },
-          "note": "Dropdown \"Destination\", 3 options: Berlin, Germany, Hamburg, Germany, Munich, Germany, shows \"Berlin, Germany\".",
+          "note": "Dropdown \"Destination\" (Find a room), 3 options: Berlin, Germany, Hamburg, Germany, Munich, Germany, shows \"Berlin, Germany\".",
           "flags": [],
           "tested": false,
           "n": 7,
@@ -1406,7 +1406,7 @@
             "w": 176,
             "h": 62
           },
-          "note": "Button \"CHECK IN 15 Dec 2026\".",
+          "note": "Button \"CHECK IN 15 Dec 2026\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 8,
@@ -1423,7 +1423,7 @@
             "w": 176,
             "h": 62
           },
-          "note": "Button \"CHECK OUT 17 Dec 2026\".",
+          "note": "Button \"CHECK OUT 17 Dec 2026\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 9,
@@ -1432,7 +1432,7 @@
         {
           "kind": "element",
           "role": "combobox",
-          "name": "Rooms",
+          "name": "ROOMS",
           "testId": "search-rooms-select",
           "box": {
             "x": 1215,
@@ -1440,7 +1440,7 @@
             "w": 80,
             "h": 24
           },
-          "note": "Dropdown \"Rooms\", 3 options: 1, 2, 3, shows \"1\".",
+          "note": "Dropdown \"ROOMS\" (Find a room), 3 options: 1, 2, 3, shows \"1\".",
           "flags": [],
           "tested": false,
           "n": 10,
@@ -1457,7 +1457,7 @@
             "w": 450,
             "h": 48
           },
-          "note": "Button \"Room 1 2 adults, 0 children\".",
+          "note": "Button \"Room 1 2 adults, 0 children\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 11,
@@ -1474,7 +1474,7 @@
             "w": 16,
             "h": 16
           },
-          "note": "Checkbox \"My dates are flexible (± 2 days)\", not selected.",
+          "note": "Checkbox \"My dates are flexible (± 2 days)\" (Find a room), not selected.",
           "flags": [],
           "tested": false,
           "n": 12,
@@ -1491,7 +1491,7 @@
             "w": 16,
             "h": 16
           },
-          "note": "Checkbox \"I need an accessible room\", not selected.",
+          "note": "Checkbox \"I need an accessible room\" (Find a room), not selected.",
           "flags": [],
           "tested": false,
           "n": 13,
@@ -1525,7 +1525,7 @@
             "w": 245,
             "h": 50
           },
-          "note": "Button \"Search available rooms →\". Tested: click opens Room › Choose a room.",
+          "note": "Button \"Search available rooms →\" (Find a room). Tested: click opens Room › Choose a room.",
           "flags": [],
           "tested": true,
           "n": 15,
@@ -1758,15 +1758,15 @@
         {
           "kind": "message",
           "role": "error",
-          "name": "4 rooms match your stay Only 2 left Garden Queen €185.00 /…",
+          "name": "4 rooms match your stay",
           "testId": null,
           "box": {
             "x": 378,
             "y": 398,
             "w": 934,
-            "h": 1119
+            "h": 36
           },
-          "note": "Message shown: \"4 rooms match your stay Only 2 left Garden Queen €185.00 / night A quiet cocoon with a private terrace overlooking the herb garden. Breakfast Garden view Rain…\"",
+          "note": "Message shown: \"4 rooms match your stay\"",
           "flags": [],
           "tested": true,
           "n": 5
@@ -1774,7 +1774,7 @@
         {
           "kind": "element",
           "role": "slider",
-          "name": "Maximum nightly price €420.00",
+          "name": "Maximum nightly price",
           "testId": "rooms-price-slider",
           "box": {
             "x": 155,
@@ -1782,7 +1782,7 @@
             "w": 166,
             "h": 18
           },
-          "note": "Slider \"Maximum nightly price €420.00\", range 180 to 420, step 5, set to 420. Tested: set shows \"1 rooms match your stay Only 2 left Garden Queen €185.00 / night A quiet cocoon with a private terrace overlooking the herb garden. Breakfast Garden view Rain…\".",
+          "note": "Slider \"Maximum nightly price\", range 180 to 420, step 5, set to 420. Tested: set shows \"1 rooms match your stay\".",
           "flags": [],
           "tested": true,
           "n": 6
@@ -1814,7 +1814,7 @@
             "w": 134,
             "h": 50
           },
-          "note": "Button \"Select room\".",
+          "note": "Button \"Select room\" (Garden Queen).",
           "flags": [],
           "tested": false,
           "n": 8
@@ -1846,7 +1846,7 @@
             "w": 134,
             "h": 50
           },
-          "note": "Button \"Select room\".",
+          "note": "Button \"Select room\" (Deluxe King).",
           "flags": [],
           "tested": false,
           "n": 10
@@ -1862,7 +1862,7 @@
             "w": 134,
             "h": 50
           },
-          "note": "Button \"Select room\".",
+          "note": "Button \"Select room\" (Pine Suite).",
           "flags": [],
           "tested": false,
           "n": 11
@@ -1878,7 +1878,7 @@
             "w": 135,
             "h": 50
           },
-          "note": "Button \"Unavailable\", disabled at capture.",
+          "note": "Button \"Unavailable\" (Rooftop Loft), disabled at capture.",
           "flags": [],
           "tested": false,
           "n": 12
@@ -1889,7 +1889,7 @@
         {
           "what": "Lower the maximum price to €200",
           "observed": [
-            "1 rooms match your stay Only 2 left Garden Queen €185.00 / night A quiet cocoon with a private terrace overlooking the herb garden. Breakfast Garden view Rain…"
+            "1 rooms match your stay"
           ],
           "expected": "Rooms above €200 are hidden and the count updates"
         }
@@ -2092,15 +2092,15 @@
         {
           "kind": "message",
           "role": "error",
-          "name": "1 rooms match your stay Only 2 left Garden Queen €185.00 /…",
+          "name": "1 rooms match your stay",
           "testId": null,
           "box": {
             "x": 378,
             "y": 398,
             "w": 934,
-            "h": 330
+            "h": 36
           },
-          "note": "Message shown: \"1 rooms match your stay Only 2 left Garden Queen €185.00 / night A quiet cocoon with a private terrace overlooking the herb garden. Breakfast Garden view Rain…\"",
+          "note": "Message shown: \"1 rooms match your stay\"",
           "flags": [],
           "tested": true,
           "n": 5,
@@ -2109,7 +2109,7 @@
         {
           "kind": "element",
           "role": "slider",
-          "name": "Maximum nightly price €200.00",
+          "name": "Maximum nightly price",
           "testId": "rooms-price-slider",
           "box": {
             "x": 155,
@@ -2117,7 +2117,7 @@
             "w": 166,
             "h": 18
           },
-          "note": "Slider \"Maximum nightly price €200.00\", range 180 to 420, step 5, set to 200. Tested: set \"420\".",
+          "note": "Slider \"Maximum nightly price\", range 180 to 420, step 5, set to 200. Tested: set \"420\".",
           "flags": [],
           "tested": true,
           "n": 6,
@@ -2151,7 +2151,7 @@
             "w": 134,
             "h": 50
           },
-          "note": "Button \"Select room\". Tested: click opens Package › Choose your experience.",
+          "note": "Button \"Select room\" (Garden Queen). Tested: click opens Package › Choose your experience.",
           "flags": [],
           "tested": true,
           "n": 8,
@@ -2351,7 +2351,7 @@
         {
           "kind": "element",
           "role": "radio",
-          "name": "Simply StayMaximum flexibility for independent travellers.Flexible cancellation · Wi-FiIncluded",
+          "name": "Simply Stay",
           "testId": "packages-room-only-radio",
           "box": {
             "x": 154,
@@ -2359,7 +2359,7 @@
             "w": 13,
             "h": 13
           },
-          "note": "Option \"Simply StayMaximum flexibility for independent travellers.Flexible ca…\", not selected.",
+          "note": "Option \"Simply Stay\", not selected.",
           "flags": [],
           "tested": false,
           "n": 4
@@ -2367,7 +2367,7 @@
         {
           "kind": "element",
           "role": "radio",
-          "name": "Morning RitualStart slowly with our locally sourced breakfast.Breakfast for all guests · Late checkout to 12:00+ €28.00 / night",
+          "name": "Morning Ritual",
           "testId": "packages-breakfast-radio",
           "box": {
             "x": 154,
@@ -2375,7 +2375,7 @@
             "w": 13,
             "h": 13
           },
-          "note": "Option \"Morning RitualStart slowly with our locally sourced breakfast.Breakfa…\", not selected. Tested: click.",
+          "note": "Option \"Morning Ritual\", not selected. Tested: click.",
           "flags": [],
           "tested": true,
           "n": 5
@@ -2383,7 +2383,7 @@
         {
           "kind": "element",
           "role": "radio",
-          "name": "The Haven RetreatA restorative stay with food and wellness included.Breakfast · 60-minute spa treatment · Welcome drinks+ €85.00 / night",
+          "name": "The Haven Retreat",
           "testId": "packages-retreat-radio",
           "box": {
             "x": 154,
@@ -2391,7 +2391,7 @@
             "w": 13,
             "h": 13
           },
-          "note": "Option \"The Haven RetreatA restorative stay with food and wellness included.B…\", not selected.",
+          "note": "Option \"The Haven Retreat\", not selected.",
           "flags": [],
           "tested": false,
           "n": 6
@@ -2399,7 +2399,7 @@
         {
           "kind": "element",
           "role": "checkbox",
-          "name": "Secure parkingCovered parking with EV charging.",
+          "name": "Secure parking",
           "testId": "packages-extra-parking-checkbox",
           "box": {
             "x": 148,
@@ -2407,7 +2407,7 @@
             "w": 16,
             "h": 13
           },
-          "note": "Checkbox \"Secure parkingCovered parking with EV charging.\", not selected. Tested: tick.",
+          "note": "Checkbox \"Secure parking\", not selected. Tested: tick.",
           "flags": [],
           "tested": true,
           "n": 7
@@ -2415,7 +2415,7 @@
         {
           "kind": "element",
           "role": "checkbox",
-          "name": "Airport transferPrivate one-way transfer.",
+          "name": "Airport transfer",
           "testId": "packages-extra-airport-transfer-checkbox",
           "box": {
             "x": 148,
@@ -2423,7 +2423,7 @@
             "w": 16,
             "h": 13
           },
-          "note": "Checkbox \"Airport transferPrivate one-way transfer.\", not selected.",
+          "note": "Checkbox \"Airport transfer\", not selected.",
           "flags": [],
           "tested": false,
           "n": 8
@@ -2431,7 +2431,7 @@
         {
           "kind": "element",
           "role": "checkbox",
-          "name": "Sparkling wineChilled local sparkling wine on arrival.",
+          "name": "Sparkling wine",
           "testId": "packages-extra-sparkling-wine-checkbox",
           "box": {
             "x": 148,
@@ -2439,7 +2439,7 @@
             "w": 16,
             "h": 13
           },
-          "note": "Checkbox \"Sparkling wineChilled local sparkling wine on arrival.\", not selected.",
+          "note": "Checkbox \"Sparkling wine\", not selected.",
           "flags": [],
           "tested": false,
           "n": 9
@@ -2646,7 +2646,7 @@
         {
           "kind": "element",
           "role": "radio",
-          "name": "Simply StayMaximum flexibility for independent travellers.Flexible cancellation · Wi-FiIncluded",
+          "name": "Simply Stay",
           "testId": "packages-room-only-radio",
           "box": {
             "x": 154,
@@ -2654,7 +2654,7 @@
             "w": 13,
             "h": 13
           },
-          "note": "Option \"Simply StayMaximum flexibility for independent travellers.Flexible ca…\", not selected.",
+          "note": "Option \"Simply Stay\", not selected.",
           "flags": [],
           "tested": false,
           "n": 4,
@@ -2663,7 +2663,7 @@
         {
           "kind": "element",
           "role": "radio",
-          "name": "Morning RitualStart slowly with our locally sourced breakfast.Breakfast for all guests · Late checkout to 12:00+ €28.00 / night",
+          "name": "Morning Ritual",
           "testId": "packages-breakfast-radio",
           "box": {
             "x": 155,
@@ -2671,7 +2671,7 @@
             "w": 13,
             "h": 13
           },
-          "note": "Option \"Morning RitualStart slowly with our locally sourced breakfast.Breakfa…\", selected.",
+          "note": "Option \"Morning Ritual\", selected.",
           "flags": [],
           "tested": false,
           "n": 5,
@@ -2680,7 +2680,7 @@
         {
           "kind": "element",
           "role": "radio",
-          "name": "The Haven RetreatA restorative stay with food and wellness included.Breakfast · 60-minute spa treatment · Welcome drinks+ €85.00 / night",
+          "name": "The Haven Retreat",
           "testId": "packages-retreat-radio",
           "box": {
             "x": 154,
@@ -2688,7 +2688,7 @@
             "w": 13,
             "h": 13
           },
-          "note": "Option \"The Haven RetreatA restorative stay with food and wellness included.B…\", not selected.",
+          "note": "Option \"The Haven Retreat\", not selected.",
           "flags": [],
           "tested": false,
           "n": 6,
@@ -2697,7 +2697,7 @@
         {
           "kind": "element",
           "role": "checkbox",
-          "name": "Secure parkingCovered parking with EV charging.",
+          "name": "Secure parking",
           "testId": "packages-extra-parking-checkbox",
           "box": {
             "x": 148,
@@ -2705,7 +2705,7 @@
             "w": 16,
             "h": 13
           },
-          "note": "Checkbox \"Secure parkingCovered parking with EV charging.\", selected.",
+          "note": "Checkbox \"Secure parking\", selected.",
           "flags": [],
           "tested": false,
           "n": 7,
@@ -2748,7 +2748,7 @@
         {
           "kind": "element",
           "role": "checkbox",
-          "name": "Airport transferPrivate one-way transfer.",
+          "name": "Airport transfer",
           "testId": "packages-extra-airport-transfer-checkbox",
           "box": {
             "x": 148,
@@ -2756,7 +2756,7 @@
             "w": 16,
             "h": 13
           },
-          "note": "Checkbox \"Airport transferPrivate one-way transfer.\", not selected.",
+          "note": "Checkbox \"Airport transfer\", not selected.",
           "flags": [],
           "tested": false,
           "n": 10,
@@ -2765,7 +2765,7 @@
         {
           "kind": "element",
           "role": "checkbox",
-          "name": "Sparkling wineChilled local sparkling wine on arrival.",
+          "name": "Sparkling wine",
           "testId": "packages-extra-sparkling-wine-checkbox",
           "box": {
             "x": 148,
@@ -2773,7 +2773,7 @@
             "w": 16,
             "h": 13
           },
-          "note": "Checkbox \"Sparkling wineChilled local sparkling wine on arrival.\", not selected.",
+          "note": "Checkbox \"Sparkling wine\", not selected.",
           "flags": [],
           "tested": false,
           "n": 11,
@@ -4236,7 +4236,7 @@
             "w": 66,
             "h": 29
           },
-          "note": "Link \"Standard\", goes to /.",
+          "note": "Link \"Standard\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 3
@@ -4252,7 +4252,7 @@
             "w": 66,
             "h": 44
           },
-          "note": "Link \"A/B variant\", goes to /.",
+          "note": "Link \"A/B variant\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 4
@@ -4268,7 +4268,7 @@
             "w": 66,
             "h": 44
           },
-          "note": "Link \"Breakfast incl.\", goes to /.",
+          "note": "Link \"Breakfast incl.\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 5
@@ -4284,7 +4284,7 @@
             "w": 300,
             "h": 45
           },
-          "note": "Dropdown \"Destination\", 3 options: Berlin, Germany, Hamburg, Germany, Munich, Germany, shows \"Berlin, Germany\".",
+          "note": "Dropdown \"Destination\" (Find a room), 3 options: Berlin, Germany, Hamburg, Germany, Munich, Germany, shows \"Berlin, Germany\".",
           "flags": [],
           "tested": false,
           "n": 6
@@ -4300,7 +4300,7 @@
             "w": 300,
             "h": 62
           },
-          "note": "Button \"CHECK IN Select date\".",
+          "note": "Button \"CHECK IN Select date\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 7
@@ -4316,7 +4316,7 @@
             "w": 300,
             "h": 61
           },
-          "note": "Button \"CHECK OUT Select date\".",
+          "note": "Button \"CHECK OUT Select date\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 8
@@ -4324,7 +4324,7 @@
         {
           "kind": "element",
           "role": "combobox",
-          "name": "Rooms",
+          "name": "ROOMS",
           "testId": "search-rooms-select",
           "box": {
             "x": 55,
@@ -4332,7 +4332,7 @@
             "w": 280,
             "h": 24
           },
-          "note": "Dropdown \"Rooms\", 3 options: 1, 2, 3, shows \"1\".",
+          "note": "Dropdown \"ROOMS\" (Find a room), 3 options: 1, 2, 3, shows \"1\".",
           "flags": [],
           "tested": false,
           "n": 9
@@ -4348,7 +4348,7 @@
             "w": 298,
             "h": 48
           },
-          "note": "Button \"Room 1 2 adults, 0 children\".",
+          "note": "Button \"Room 1 2 adults, 0 children\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 10
@@ -4364,7 +4364,7 @@
             "w": 16,
             "h": 16
           },
-          "note": "Checkbox \"My dates are flexible (± 2 days)\", not selected.",
+          "note": "Checkbox \"My dates are flexible (± 2 days)\" (Find a room), not selected.",
           "flags": [],
           "tested": false,
           "n": 11
@@ -4380,7 +4380,7 @@
             "w": 16,
             "h": 16
           },
-          "note": "Checkbox \"I need an accessible room\", not selected.",
+          "note": "Checkbox \"I need an accessible room\" (Find a room), not selected.",
           "flags": [],
           "tested": false,
           "n": 12
@@ -4396,7 +4396,7 @@
             "w": 245,
             "h": 50
           },
-          "note": "Button \"Search available rooms →\". Tested: click shows \"Choose a check-out date after your check-in date.\".",
+          "note": "Button \"Search available rooms →\" (Find a room). Tested: click shows \"Choose a check-out date after your check-in date.\".",
           "flags": [],
           "tested": true,
           "n": 13
@@ -4573,7 +4573,7 @@
             "w": 66,
             "h": 29
           },
-          "note": "Link \"Standard\", goes to /.",
+          "note": "Link \"Standard\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 3,
@@ -4590,7 +4590,7 @@
             "w": 66,
             "h": 44
           },
-          "note": "Link \"A/B variant\", goes to /.",
+          "note": "Link \"A/B variant\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 4,
@@ -4607,7 +4607,7 @@
             "w": 66,
             "h": 44
           },
-          "note": "Link \"Breakfast incl.\", goes to /.",
+          "note": "Link \"Breakfast incl.\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 5,
@@ -4624,7 +4624,7 @@
             "w": 300,
             "h": 45
           },
-          "note": "Dropdown \"Destination\", 3 options: Berlin, Germany, Hamburg, Germany, Munich, Germany, shows \"Berlin, Germany\".",
+          "note": "Dropdown \"Destination\" (Find a room), 3 options: Berlin, Germany, Hamburg, Germany, Munich, Germany, shows \"Berlin, Germany\".",
           "flags": [],
           "tested": false,
           "n": 6,
@@ -4641,7 +4641,7 @@
             "w": 300,
             "h": 62
           },
-          "note": "Button \"CHECK IN Select date\". Tested: click.",
+          "note": "Button \"CHECK IN Select date\" (Find a room). Tested: click.",
           "flags": [],
           "tested": true,
           "n": 7,
@@ -4658,7 +4658,7 @@
             "w": 300,
             "h": 61
           },
-          "note": "Button \"CHECK OUT Select date\".",
+          "note": "Button \"CHECK OUT Select date\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 8,
@@ -4667,7 +4667,7 @@
         {
           "kind": "element",
           "role": "combobox",
-          "name": "Rooms",
+          "name": "ROOMS",
           "testId": "search-rooms-select",
           "box": {
             "x": 55,
@@ -4675,7 +4675,7 @@
             "w": 280,
             "h": 24
           },
-          "note": "Dropdown \"Rooms\", 3 options: 1, 2, 3, shows \"1\".",
+          "note": "Dropdown \"ROOMS\" (Find a room), 3 options: 1, 2, 3, shows \"1\".",
           "flags": [],
           "tested": false,
           "n": 9,
@@ -4692,7 +4692,7 @@
             "w": 298,
             "h": 48
           },
-          "note": "Button \"Room 1 2 adults, 0 children\".",
+          "note": "Button \"Room 1 2 adults, 0 children\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 10,
@@ -4709,7 +4709,7 @@
             "w": 16,
             "h": 16
           },
-          "note": "Checkbox \"My dates are flexible (± 2 days)\", not selected.",
+          "note": "Checkbox \"My dates are flexible (± 2 days)\" (Find a room), not selected.",
           "flags": [],
           "tested": false,
           "n": 11,
@@ -4726,7 +4726,7 @@
             "w": 16,
             "h": 16
           },
-          "note": "Checkbox \"I need an accessible room\", not selected.",
+          "note": "Checkbox \"I need an accessible room\" (Find a room), not selected.",
           "flags": [],
           "tested": false,
           "n": 12,
@@ -4760,7 +4760,7 @@
             "w": 245,
             "h": 50
           },
-          "note": "Button \"Search available rooms →\".",
+          "note": "Button \"Search available rooms →\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 14,
@@ -4930,7 +4930,7 @@
             "w": 66,
             "h": 29
           },
-          "note": "Link \"Standard\", goes to /.",
+          "note": "Link \"Standard\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 3,
@@ -4947,7 +4947,7 @@
             "w": 66,
             "h": 44
           },
-          "note": "Link \"A/B variant\", goes to /.",
+          "note": "Link \"A/B variant\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 4,
@@ -4964,7 +4964,7 @@
             "w": 66,
             "h": 44
           },
-          "note": "Link \"Breakfast incl.\", goes to /.",
+          "note": "Link \"Breakfast incl.\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 5,
@@ -4981,7 +4981,7 @@
             "w": 300,
             "h": 45
           },
-          "note": "Dropdown \"Destination\", 3 options: Berlin, Germany, Hamburg, Germany, Munich, Germany, shows \"Berlin, Germany\".",
+          "note": "Dropdown \"Destination\" (Find a room), 3 options: Berlin, Germany, Hamburg, Germany, Munich, Germany, shows \"Berlin, Germany\".",
           "flags": [],
           "tested": false,
           "n": 6,
@@ -4998,7 +4998,7 @@
             "w": 300,
             "h": 62
           },
-          "note": "Button \"CHECK IN Select date\".",
+          "note": "Button \"CHECK IN Select date\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 7,
@@ -5015,7 +5015,7 @@
             "w": 300,
             "h": 61
           },
-          "note": "Button \"CHECK OUT Select date\".",
+          "note": "Button \"CHECK OUT Select date\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 8,
@@ -5024,7 +5024,7 @@
         {
           "kind": "element",
           "role": "combobox",
-          "name": "Rooms",
+          "name": "ROOMS",
           "testId": "search-rooms-select",
           "box": {
             "x": 55,
@@ -5032,7 +5032,7 @@
             "w": 280,
             "h": 24
           },
-          "note": "Dropdown \"Rooms\", 3 options: 1, 2, 3, shows \"1\".",
+          "note": "Dropdown \"ROOMS\" (Find a room), 3 options: 1, 2, 3, shows \"1\".",
           "flags": [],
           "tested": false,
           "n": 9,
@@ -5049,7 +5049,7 @@
             "w": 298,
             "h": 48
           },
-          "note": "Button \"Room 1 2 adults, 0 children\".",
+          "note": "Button \"Room 1 2 adults, 0 children\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 10,
@@ -5066,7 +5066,7 @@
             "w": 19,
             "h": 35
           },
-          "note": "Button \"Previous month\", disabled at capture.",
+          "note": "Button \"Previous month\" (Find a room), disabled at capture.",
           "flags": [
             {
               "rule": "WCAG 2.2 SC 2.5.8 Target Size (Minimum)",
@@ -5088,7 +5088,7 @@
             "w": 19,
             "h": 35
           },
-          "note": "Button \"Next month\".",
+          "note": "Button \"Next month\" (Find a room).",
           "flags": [
             {
               "rule": "WCAG 2.2 SC 2.5.8 Target Size (Minimum)",
@@ -5110,7 +5110,7 @@
             "w": 26,
             "h": 35
           },
-          "note": "Button \"Close calendar\".",
+          "note": "Button \"Close calendar\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 13,
@@ -5127,7 +5127,7 @@
             "w": 16,
             "h": 16
           },
-          "note": "Checkbox \"My dates are flexible (± 2 days)\", not selected.",
+          "note": "Checkbox \"My dates are flexible (± 2 days)\" (Find a room), not selected.",
           "flags": [],
           "tested": false,
           "n": 14,
@@ -5144,7 +5144,7 @@
             "w": 16,
             "h": 16
           },
-          "note": "Checkbox \"I need an accessible room\", not selected.",
+          "note": "Checkbox \"I need an accessible room\" (Find a room), not selected.",
           "flags": [],
           "tested": false,
           "n": 15,
@@ -5195,7 +5195,7 @@
             "w": 245,
             "h": 50
           },
-          "note": "Button \"Search available rooms →\".",
+          "note": "Button \"Search available rooms →\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 18,
@@ -5387,7 +5387,7 @@
             "w": 66,
             "h": 29
           },
-          "note": "Link \"Standard\", goes to /.",
+          "note": "Link \"Standard\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 3,
@@ -5404,7 +5404,7 @@
             "w": 66,
             "h": 44
           },
-          "note": "Link \"A/B variant\", goes to /.",
+          "note": "Link \"A/B variant\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 4,
@@ -5421,7 +5421,7 @@
             "w": 66,
             "h": 44
           },
-          "note": "Link \"Breakfast incl.\", goes to /.",
+          "note": "Link \"Breakfast incl.\" (Find a room), goes to /.",
           "flags": [],
           "tested": false,
           "n": 5,
@@ -5438,7 +5438,7 @@
             "w": 300,
             "h": 45
           },
-          "note": "Dropdown \"Destination\", 3 options: Berlin, Germany, Hamburg, Germany, Munich, Germany, shows \"Berlin, Germany\".",
+          "note": "Dropdown \"Destination\" (Find a room), 3 options: Berlin, Germany, Hamburg, Germany, Munich, Germany, shows \"Berlin, Germany\".",
           "flags": [],
           "tested": false,
           "n": 6,
@@ -5455,7 +5455,7 @@
             "w": 300,
             "h": 62
           },
-          "note": "Button \"CHECK IN 15 Dec 2026\".",
+          "note": "Button \"CHECK IN 15 Dec 2026\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 7,
@@ -5472,7 +5472,7 @@
             "w": 300,
             "h": 61
           },
-          "note": "Button \"CHECK OUT 17 Dec 2026\".",
+          "note": "Button \"CHECK OUT 17 Dec 2026\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 8,
@@ -5481,7 +5481,7 @@
         {
           "kind": "element",
           "role": "combobox",
-          "name": "Rooms",
+          "name": "ROOMS",
           "testId": "search-rooms-select",
           "box": {
             "x": 55,
@@ -5489,7 +5489,7 @@
             "w": 280,
             "h": 24
           },
-          "note": "Dropdown \"Rooms\", 3 options: 1, 2, 3, shows \"1\".",
+          "note": "Dropdown \"ROOMS\" (Find a room), 3 options: 1, 2, 3, shows \"1\".",
           "flags": [],
           "tested": false,
           "n": 9,
@@ -5506,7 +5506,7 @@
             "w": 298,
             "h": 48
           },
-          "note": "Button \"Room 1 2 adults, 0 children\".",
+          "note": "Button \"Room 1 2 adults, 0 children\" (Find a room).",
           "flags": [],
           "tested": false,
           "n": 10,
@@ -5523,7 +5523,7 @@
             "w": 16,
             "h": 16
           },
-          "note": "Checkbox \"My dates are flexible (± 2 days)\", not selected.",
+          "note": "Checkbox \"My dates are flexible (± 2 days)\" (Find a room), not selected.",
           "flags": [],
           "tested": false,
           "n": 11,
@@ -5540,7 +5540,7 @@
             "w": 16,
             "h": 16
           },
-          "note": "Checkbox \"I need an accessible room\", not selected.",
+          "note": "Checkbox \"I need an accessible room\" (Find a room), not selected.",
           "flags": [],
           "tested": false,
           "n": 12,
@@ -5574,7 +5574,7 @@
             "w": 245,
             "h": 50
           },
-          "note": "Button \"Search available rooms →\". Tested: click opens Room › Choose a room.",
+          "note": "Button \"Search available rooms →\" (Find a room). Tested: click opens Room › Choose a room.",
           "flags": [],
           "tested": true,
           "n": 14,
@@ -5791,7 +5791,7 @@
         {
           "kind": "element",
           "role": "slider",
-          "name": "Maximum nightly price €420.00",
+          "name": "Maximum nightly price",
           "testId": "rooms-price-slider",
           "box": {
             "x": 55,
@@ -5799,7 +5799,7 @@
             "w": 280,
             "h": 18
           },
-          "note": "Slider \"Maximum nightly price €420.00\", range 180 to 420, step 5, set to 420. Tested: set shows \"1 rooms match your stay Only 2 left Garden Queen €185.00 / night A quiet cocoon with a private terrace overlooking the herb garden. Breakfast Garden view Rain…\".",
+          "note": "Slider \"Maximum nightly price\", range 180 to 420, step 5, set to 420. Tested: set shows \"1 rooms match your stay\".",
           "flags": [],
           "tested": true,
           "n": 4
@@ -5839,15 +5839,15 @@
         {
           "kind": "message",
           "role": "error",
-          "name": "4 rooms match your stay Only 2 left Garden Queen €185.00 /…",
+          "name": "4 rooms match your stay",
           "testId": null,
           "box": {
             "x": 28,
             "y": 736,
             "w": 334,
-            "h": 2292
+            "h": 36
           },
-          "note": "Message shown: \"4 rooms match your stay Only 2 left Garden Queen €185.00 / night A quiet cocoon with a private terrace overlooking the herb garden. Breakfast Garden view Rain…\"",
+          "note": "Message shown: \"4 rooms match your stay\"",
           "flags": [],
           "tested": true,
           "n": 7
@@ -5863,7 +5863,7 @@
             "w": 134,
             "h": 50
           },
-          "note": "Button \"Select room\".",
+          "note": "Button \"Select room\" (Garden Queen).",
           "flags": [],
           "tested": false,
           "n": 8
@@ -5879,7 +5879,7 @@
             "w": 134,
             "h": 50
           },
-          "note": "Button \"Select room\".",
+          "note": "Button \"Select room\" (Deluxe King).",
           "flags": [],
           "tested": false,
           "n": 9
@@ -5895,7 +5895,7 @@
             "w": 134,
             "h": 50
           },
-          "note": "Button \"Select room\".",
+          "note": "Button \"Select room\" (Pine Suite).",
           "flags": [],
           "tested": false,
           "n": 10
@@ -5911,7 +5911,7 @@
             "w": 135,
             "h": 50
           },
-          "note": "Button \"Unavailable\", disabled at capture.",
+          "note": "Button \"Unavailable\" (Rooftop Loft), disabled at capture.",
           "flags": [],
           "tested": false,
           "n": 11
@@ -5922,7 +5922,7 @@
         {
           "what": "Lower the maximum price to €200",
           "observed": [
-            "1 rooms match your stay Only 2 left Garden Queen €185.00 / night A quiet cocoon with a private terrace overlooking the herb garden. Breakfast Garden view Rain…"
+            "1 rooms match your stay"
           ],
           "expected": "Rooms above €200 are hidden and the count updates"
         }
@@ -6108,7 +6108,7 @@
         {
           "kind": "element",
           "role": "slider",
-          "name": "Maximum nightly price €200.00",
+          "name": "Maximum nightly price",
           "testId": "rooms-price-slider",
           "box": {
             "x": 55,
@@ -6116,7 +6116,7 @@
             "w": 280,
             "h": 18
           },
-          "note": "Slider \"Maximum nightly price €200.00\", range 180 to 420, step 5, set to 200. Tested: set \"420\".",
+          "note": "Slider \"Maximum nightly price\", range 180 to 420, step 5, set to 200. Tested: set \"420\".",
           "flags": [],
           "tested": true,
           "n": 4,
@@ -6159,15 +6159,15 @@
         {
           "kind": "message",
           "role": "error",
-          "name": "1 rooms match your stay Only 2 left Garden Queen €185.00 /…",
+          "name": "1 rooms match your stay",
           "testId": null,
           "box": {
             "x": 28,
             "y": 736,
             "w": 334,
-            "h": 596
+            "h": 36
           },
-          "note": "Message shown: \"1 rooms match your stay Only 2 left Garden Queen €185.00 / night A quiet cocoon with a private terrace overlooking the herb garden. Breakfast Garden view Rain…\"",
+          "note": "Message shown: \"1 rooms match your stay\"",
           "flags": [],
           "tested": true,
           "n": 7,
@@ -6184,7 +6184,7 @@
             "w": 134,
             "h": 50
           },
-          "note": "Button \"Select room\". Tested: click opens Package › Choose your experience.",
+          "note": "Button \"Select room\" (Garden Queen). Tested: click opens Package › Choose your experience.",
           "flags": [],
           "tested": true,
           "n": 8,
@@ -6351,7 +6351,7 @@
         {
           "kind": "element",
           "role": "radio",
-          "name": "Simply StayMaximum flexibility for independent travellers.Flexible cancellation · Wi-FiIncluded",
+          "name": "Simply Stay",
           "testId": "packages-room-only-radio",
           "box": {
             "x": 48,
@@ -6359,7 +6359,7 @@
             "w": 13,
             "h": 13
           },
-          "note": "Option \"Simply StayMaximum flexibility for independent travellers.Flexible ca…\", not selected.",
+          "note": "Option \"Simply Stay\", not selected.",
           "flags": [],
           "tested": false,
           "n": 3
@@ -6367,7 +6367,7 @@
         {
           "kind": "element",
           "role": "radio",
-          "name": "Morning RitualStart slowly with our locally sourced breakfast.Breakfast for all guests · Late checkout to 12:00+ €28.00 / night",
+          "name": "Morning Ritual",
           "testId": "packages-breakfast-radio",
           "box": {
             "x": 48,
@@ -6375,7 +6375,7 @@
             "w": 13,
             "h": 13
           },
-          "note": "Option \"Morning RitualStart slowly with our locally sourced breakfast.Breakfa…\", not selected. Tested: click.",
+          "note": "Option \"Morning Ritual\", not selected. Tested: click.",
           "flags": [],
           "tested": true,
           "n": 4
@@ -6383,7 +6383,7 @@
         {
           "kind": "element",
           "role": "radio",
-          "name": "The Haven RetreatA restorative stay with food and wellness included.Breakfast · 60-minute spa treatment · Welcome drinks+ €85.00 / night",
+          "name": "The Haven Retreat",
           "testId": "packages-retreat-radio",
           "box": {
             "x": 48,
@@ -6391,7 +6391,7 @@
             "w": 13,
             "h": 13
           },
-          "note": "Option \"The Haven RetreatA restorative stay with food and wellness included.B…\", not selected.",
+          "note": "Option \"The Haven Retreat\", not selected.",
           "flags": [],
           "tested": false,
           "n": 5
@@ -6399,7 +6399,7 @@
         {
           "kind": "element",
           "role": "checkbox",
-          "name": "Secure parkingCovered parking with EV charging.",
+          "name": "Secure parking",
           "testId": "packages-extra-parking-checkbox",
           "box": {
             "x": 48,
@@ -6407,7 +6407,7 @@
             "w": 16,
             "h": 13
           },
-          "note": "Checkbox \"Secure parkingCovered parking with EV charging.\", not selected. Tested: tick.",
+          "note": "Checkbox \"Secure parking\", not selected. Tested: tick.",
           "flags": [],
           "tested": true,
           "n": 6
@@ -6415,7 +6415,7 @@
         {
           "kind": "element",
           "role": "checkbox",
-          "name": "Airport transferPrivate one-way transfer.",
+          "name": "Airport transfer",
           "testId": "packages-extra-airport-transfer-checkbox",
           "box": {
             "x": 48,
@@ -6423,7 +6423,7 @@
             "w": 16,
             "h": 13
           },
-          "note": "Checkbox \"Airport transferPrivate one-way transfer.\", not selected.",
+          "note": "Checkbox \"Airport transfer\", not selected.",
           "flags": [],
           "tested": false,
           "n": 7
@@ -6431,7 +6431,7 @@
         {
           "kind": "element",
           "role": "checkbox",
-          "name": "Sparkling wineChilled local sparkling wine on arrival.",
+          "name": "Sparkling wine",
           "testId": "packages-extra-sparkling-wine-checkbox",
           "box": {
             "x": 48,
@@ -6439,7 +6439,7 @@
             "w": 16,
             "h": 13
           },
-          "note": "Checkbox \"Sparkling wineChilled local sparkling wine on arrival.\", not selected.",
+          "note": "Checkbox \"Sparkling wine\", not selected.",
           "flags": [],
           "tested": false,
           "n": 8
@@ -6629,7 +6629,7 @@
         {
           "kind": "element",
           "role": "radio",
-          "name": "Simply StayMaximum flexibility for independent travellers.Flexible cancellation · Wi-FiIncluded",
+          "name": "Simply Stay",
           "testId": "packages-room-only-radio",
           "box": {
             "x": 48,
@@ -6637,7 +6637,7 @@
             "w": 13,
             "h": 13
           },
-          "note": "Option \"Simply StayMaximum flexibility for independent travellers.Flexible ca…\", not selected.",
+          "note": "Option \"Simply Stay\", not selected.",
           "flags": [],
           "tested": false,
           "n": 3,
@@ -6646,7 +6646,7 @@
         {
           "kind": "element",
           "role": "radio",
-          "name": "Morning RitualStart slowly with our locally sourced breakfast.Breakfast for all guests · Late checkout to 12:00+ €28.00 / night",
+          "name": "Morning Ritual",
           "testId": "packages-breakfast-radio",
           "box": {
             "x": 49,
@@ -6654,7 +6654,7 @@
             "w": 13,
             "h": 13
           },
-          "note": "Option \"Morning RitualStart slowly with our locally sourced breakfast.Breakfa…\", selected.",
+          "note": "Option \"Morning Ritual\", selected.",
           "flags": [],
           "tested": false,
           "n": 4,
@@ -6663,7 +6663,7 @@
         {
           "kind": "element",
           "role": "radio",
-          "name": "The Haven RetreatA restorative stay with food and wellness included.Breakfast · 60-minute spa treatment · Welcome drinks+ €85.00 / night",
+          "name": "The Haven Retreat",
           "testId": "packages-retreat-radio",
           "box": {
             "x": 48,
@@ -6671,7 +6671,7 @@
             "w": 13,
             "h": 13
           },
-          "note": "Option \"The Haven RetreatA restorative stay with food and wellness included.B…\", not selected.",
+          "note": "Option \"The Haven Retreat\", not selected.",
           "flags": [],
           "tested": false,
           "n": 5,
@@ -6680,7 +6680,7 @@
         {
           "kind": "element",
           "role": "checkbox",
-          "name": "Secure parkingCovered parking with EV charging.",
+          "name": "Secure parking",
           "testId": "packages-extra-parking-checkbox",
           "box": {
             "x": 48,
@@ -6688,7 +6688,7 @@
             "w": 16,
             "h": 13
           },
-          "note": "Checkbox \"Secure parkingCovered parking with EV charging.\", selected.",
+          "note": "Checkbox \"Secure parking\", selected.",
           "flags": [],
           "tested": false,
           "n": 6,
@@ -6731,7 +6731,7 @@
         {
           "kind": "element",
           "role": "checkbox",
-          "name": "Airport transferPrivate one-way transfer.",
+          "name": "Airport transfer",
           "testId": "packages-extra-airport-transfer-checkbox",
           "box": {
             "x": 48,
@@ -6739,7 +6739,7 @@
             "w": 16,
             "h": 13
           },
-          "note": "Checkbox \"Airport transferPrivate one-way transfer.\", not selected.",
+          "note": "Checkbox \"Airport transfer\", not selected.",
           "flags": [],
           "tested": false,
           "n": 9,
@@ -6748,7 +6748,7 @@
         {
           "kind": "element",
           "role": "checkbox",
-          "name": "Sparkling wineChilled local sparkling wine on arrival.",
+          "name": "Sparkling wine",
           "testId": "packages-extra-sparkling-wine-checkbox",
           "box": {
             "x": 48,
@@ -6756,7 +6756,7 @@
             "w": 16,
             "h": 13
           },
-          "note": "Checkbox \"Sparkling wineChilled local sparkling wine on arrival.\", not selected.",
+          "note": "Checkbox \"Sparkling wine\", not selected.",
           "flags": [],
           "tested": false,
           "n": 10,
@@ -8261,7 +8261,7 @@
         "screen": "desktop-05-room-choose-a-room",
         "navigates": false,
         "observed": [
-          "1 rooms match your stay Only 2 left Garden Queen €185.00 / night A quiet cocoon with a private terrace overlooking the herb garden. Breakfast Garden view Rain…"
+          "1 rooms match your stay"
         ]
       },
       {
@@ -8666,7 +8666,7 @@
         "screen": "mobile-05-room-choose-a-room",
         "navigates": false,
         "observed": [
-          "1 rooms match your stay Only 2 left Garden Queen €185.00 / night A quiet cocoon with a private terrace overlooking the herb garden. Breakfast Garden view Rain…"
+          "1 rooms match your stay"
         ]
       },
       {

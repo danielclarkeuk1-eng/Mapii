@@ -197,7 +197,7 @@ ROLE_WORD = {
 def describe_element(el: dict) -> str:
     word = ROLE_WORD.get(el["role"], el["role"].capitalize())
     name = short(el["name"]) if el["name"] else "(no accessible name)"
-    parts = [f'{word} "{name}"']
+    parts = [f'{word} "{name}"' + (f' ({short(el["context"], 40)})' if el.get("context") else "")]
     r = el["role"]
     if r == "combobox" and el.get("options"):
         parts.append(f'{len(el["options"])} options: {", ".join(short(o, 24) for o in el["options"][:6])}{"…" if len(el["options"]) > 6 else ""}')

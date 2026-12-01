@@ -260,7 +260,8 @@ function section(panel, title, y, width) {
 }
 
 function buildBoard(map, s, x, y) {
-  var P = 48, NOTES_W = 560, HEADER = 150;
+  var P = 48, HEADER = 150;
+  var NOTES_W = s.viewport === 'mobile' ? 400 : 560; // narrower panel beside the 390 px phone screens
   var ids = byId(map);
   var shotW = s.image.cssWidth, shotH = s.image.cssHeight;
   var board = makeFrame(figma.currentPage, screenTitle(map, s), x, y, P * 3 + shotW + NOTES_W, HEADER + shotH + P, COLOURS.paper);
