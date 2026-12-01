@@ -66,6 +66,11 @@
       const viewports = ['desktop', 'mobile'].filter((v) => $(v).checked);
       parent.postMessage({ pluginMessage: { type: 'build', bundle, options: { viewports, states: $('states').checked } } }, '*');
       status('Building in Figma…');
+      // If the plugin code never answers, this panel is not running as a Figma plugin
+      window.mapiiTimer = setTimeout(() => {
+        status('Nothing answered. Mapii must run as a plugin in the Figma desktop app: Plugins › Development › Import plugin from manifest, then Plugins › Development › Mapii.', true);
+        $('build').disabled = false;
+      }, 4000);
     } catch (err) {
       status(err.message, true);
       $('build').disabled = false;
@@ -75,6 +80,7 @@
   onmessage = (e) => {
     const msg = e.data.pluginMessage;
     if (!msg) return;
+    clearTimeout(window.mapiiTimer);
     if (msg.type === 'progress') status(msg.text);
     if (msg.type === 'done') { status(msg.text); $('build').disabled = false; }
     if (msg.type === 'error') { status(msg.text, true); $('build').disabled = false; }
